@@ -1,7 +1,8 @@
 {
   "name": "sample-tiled-vite",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Sample Excalibur Tiled Plugin with Vite",
+  "type": "module",
   "scripts": {
     "start": "vite",
     "start:debug": "vite -d",
@@ -16,10 +17,10 @@
   "license": "BSD-2-Clause",
   "dependencies": {
     "@excaliburjs/plugin-tiled": "^1.0.0",
-    "excalibur": "^1.0.0"
+    "excalibur": "^1.0.1"
   },
   "devDependencies": {
-    "typescript": "7.0.2",
-    "vite": "8.3.6"
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
   }
 }
